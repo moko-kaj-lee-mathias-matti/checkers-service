@@ -1,0 +1,15 @@
+package be.kdg.team22.checkersservice.infrastructure.register;
+
+import java.util.List;
+
+public record RegisterSettingDefinition(
+        String name,
+        String type,
+        boolean required,
+        Integer min,
+        Integer max,
+        List<String> allowedValues,
+        Object defaultValue
+) {
+}
+

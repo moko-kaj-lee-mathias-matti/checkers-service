@@ -5,8 +5,8 @@ Content-Type: application/x-www-form-urlencoded
 grant_type = password &
 client_id = user-service &
 client_secret = ZmXSd2mIzB6hsLrybeD3gH0c11vPwrej &
-username = matti &
-password = loginmatti &
+username = mathias &
+password = loginmathias &
 scope = openid
 
 > {%
@@ -19,7 +19,7 @@ Content-Type: application/json
 
 {
   "players": [
-    "642999ad-c546-40b6-876c-1048971c7942",
+    "bd169114-8834-4a40-983f-59b4d8bc1334",
     "cf36d3e1-a1e0-4c18-89eb-95fa76fc81ee"
   ],
   "settings": {

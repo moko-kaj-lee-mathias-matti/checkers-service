@@ -1,5 +1,6 @@
 package be.kdg.team22.checkersservice.config;
 
+import be.kdg.team22.checkersservice.infrastructure.register.SettingType;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.stereotype.Component;
 
@@ -20,7 +21,6 @@ public class GameInfoProperties {
     private BigDecimal price;
     private String category;
     private List<Achievement> achievements;
-
     private SettingsDefinition settingsDefinition;
 
     public String name() {
@@ -172,7 +172,7 @@ public class GameInfoProperties {
 
     public static class Setting {
         private String name;
-        private String type;
+        private SettingType type;
         private boolean required;
         private Integer min;
         private Integer max;
@@ -187,11 +187,11 @@ public class GameInfoProperties {
             this.name = name;
         }
 
-        public String type() {
+        public SettingType type() {
             return type;
         }
 
-        public void setType(String type) {
+        public void setType(SettingType type) {
             this.type = type;
         }
 

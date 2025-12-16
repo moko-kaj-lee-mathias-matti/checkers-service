@@ -4,7 +4,7 @@ import java.util.List;
 
 public record RegisterSettingDefinition(
         String name,
-        String type,
+        SettingType type,
         boolean required,
         Integer min,
         Integer max,
@@ -12,4 +12,3 @@ public record RegisterSettingDefinition(
         Object defaultValue
 ) {
 }
-

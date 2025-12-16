@@ -37,15 +37,15 @@ public class GameRegistrationStartup {
 
         RegisterGameRequest.GameSettingsDefinition settingsDefinition = null;
         if (gameInfo.settingsDefinition() != null && gameInfo.settingsDefinition().settings() != null) {
-            var defs = gameInfo.settingsDefinition().settings().stream()
-                    .map(s -> new RegisterSettingDefinition(
-                            s.name(),
-                            s.type(),
-                            s.required(),
-                            s.min(),
-                            s.max(),
-                            s.allowedValues(),
-                            s.defaultValue()
+            List<RegisterSettingDefinition> defs = gameInfo.settingsDefinition().settings().stream()
+                    .map(setting -> new RegisterSettingDefinition(
+                            setting.name(),
+                            setting.type(),
+                            setting.required(),
+                            setting.min(),
+                            setting.max(),
+                            setting.allowedValues(),
+                            setting.defaultValue()
                     ))
                     .toList();
 
